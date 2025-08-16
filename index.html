@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LogWell helps rural water well owners, operators, and communities stay on top of testing schedules, organize records, and ensure safe, clean water. Simple, practical, and reliable.">
+  <meta property="og:title" content="LogWell — Simple Water Well Management">
+  <meta property="og:description"
+    content="Helping rural well owners and communities stay on top of testing schedules, records, and compliance.">
+  <meta property="og:image" content="https://logwell.ca/images/social-preview.jpg">
+  <meta property="og:url" content="https://logwell.ca">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="shortcut icon" href="/images/favicon.ico">
+
+
+  <title>LogWell - Simple Water Well Management</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    });
+  </script>
+</head>
+
+<body class="bg-white text-gray-800">
+  <!-- Header / Navbar -->
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="images/logwell-logo-1-transp.png" alt="LogWell Logo" class="h-10 w-auto">
+        <span class="text-xl font-bold text-blue-800">LogWell - Simple Tools for Safe Water</span>
+      </div>
+      <!-- Future nav links if needed -->
+      <nav class="hidden md:flex space-x-6 text-gray-600">
+        <a href="#features" class="hover:text-blue-700">Features</a>
+        <a href="#about" class="hover:text-blue-700">About</a>
+        <a href="#signup" class="hover:text-blue-700">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-50">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <!-- Left: Text -->
+      <div>
+        <h1 class="text-4xl md:text-5xl font-bold text-blue-800">Safe and Secure Water Well Management</h1>
+        <p class="mt-4 text-lg text-gray-600">Helping rural water well owners and operators stay on top of testing
+          schedules and data.
+        </p>
+        <div class="mt-6">
+          <a href="#signup" class="px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700">Get
+            Started</a>
+        </div>
+      </div>
+      <!-- Right: Hero Image -->
+      <div>
+        <img src="images/farm-well.png" alt="Well management illustration" class="rounded-2xl shadow">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
+    <div class="p-6 rounded-2xl shadow bg-white text-center">
+      <img src="images/report-barchart-svgrepo-com.svg" alt="Organize Icon" class="h-12 mx-auto mb-4">
+      <h3 class="text-xl font-semibold text-blue-700">Stay Organized</h3>
+      <p class="mt-2 text-gray-600">Automatic reminders keep you on track with water testing requirements.</p>
+      <p class="mt-2 text-gray-600">Never miss another important deadline or scramble to find paperwork again.</p>
+    </div>
+    <div class="p-6 rounded-2xl shadow bg-white text-center">
+      <img src="images/data-quality-svgrepo-com.svg" alt="Logging Icon" class="h-12 mx-auto mb-4">
+      <h3 class="text-xl font-semibold text-blue-700">Simple Logging</h3>
+      <p class="mt-2 text-gray-600">Quickly record test results and maintain a clear history of your well.</p>
+      <p class="mt-2 text-gray-600">With everything stored in one secure place, always know where your records are.</p>
+    </div>
+    <div class="p-6 rounded-2xl shadow bg-white text-center">
+      <img src="images/peace-symbol-svgrepo-com.svg" alt="Peace Icon" class="h-12 mx-auto mb-4">
+      <h3 class="text-xl font-semibold text-blue-700">Peace of Mind</h3>
+      <p class="mt-2 text-gray-600">Ensure safe, clean water for your family and community.</p>
+      <p class="mt-2 text-gray-600">Rest easy knowing you have a system that helps you stay prepared.</p>
+    </div>
+    <div class="p-6 rounded-2xl shadow bg-white text-center">
+      <img src="images/mobile-svgrepo-com.svg" alt="Mobile Icon" class="h-12 mx-auto mb-4">
+      <h3 class="text-xl font-semibold text-blue-700">Mobile Friendly</h3>
+      <p class="mt-2 text-gray-600">Access your well data anytime, anywhere, on any device.</p>
+      <p class="mt-2 text-gray-600">Log results in the field or check reminders on the go with a fully responsive
+        design.</p>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-gray-50 py-8">
+    <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center mb-16">
+      <div>
+        <img src="images/water-reports.png" alt="Cup of Water and Reports" class="rounded-2xl shadow">
+      </div>
+      <div>
+        <h2 class="text-3xl font-bold text-blue-800">Who we are.</h2>
+        <!-- <h2 class="text-xl font-bold text-blue-800">Simple tools for safe water.</h2> -->
+        <p class="mt-4 text-lg text-gray-600">
+          We're a small Saskatchewan-based team passionate about technology, water safety, and helping rural communities
+          thrive. LogWell is built on simplicity, trust, and practicality -- no confusing software, just results that
+          matter. </p>
+        <p class="mt-4 text-lg text-gray-600">
+          It can be difficult to stay on top of well water testing, to keep records organized, and to meet compliance
+          requirements. Too often, results are misplaced, reminders come too late, or reports take hours to prepare.
+        </p>
+      </div>
+    </div>
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-blue-800">Simple tools for safe water.</h2>
+      <!-- <h2 class="text-xl font-bold text-blue-800">Simple tools for safe water.</h2> -->
+      <p class="mt-4 text-lg text-gray-600">
+        We built LogWell to make rural water well management simple.
+        We believe every person, family, farm, and community deserves safe, clean water — without the stress of
+        forgetting tests or losing records. We started LogWell with one goal: to make water safety easy for rural well
+        owners, RM offices, and communities. No complicated software. No endless spreadsheets. Just an easy-to-use,
+        reliable tool that works the way you do.
+      </p>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section id="signup" class="bg-blue-600 text-white text-center py-16">
+    <h2 class="text-3xl font-bold">Be the first to know when LogWell launches.</h2>
+    <h3 class="text-xl mt-6">Sign up for the free three month pilot today.</h3>
+    <form class="fade-in max-w-5xl mx-auto mt-8 grid gap-4 md:grid-cols-2 md:gap-6 px-6"
+      action="https://formspree.io/f/xpwlezen" method="POST">
+      <input type="email" name="email" required placeholder="Enter your email"
+        class="px-4 py-3 rounded-lg text-gray-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-300 transition">
+      <input type="text" name="name" required placeholder="Enter your name"
+        class="px-4 py-3 rounded-lg text-gray-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-300 transition">
+      <input type="text" name="organization" required placeholder="Organization"
+        class="px-4 py-3 rounded-lg text-gray-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-300 transition">
+      <input type="text" name="community" required placeholder="Community"
+        class="px-4 py-3 rounded-lg text-gray-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-300 transition">
+      <textarea name="comments" placeholder="Any additional comments?"
+        class="md:col-span-2 px-4 py-3 rounded-lg text-gray-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-300 transition resize-none"></textarea>
+      <button type="submit"
+        class="md:col-span-2 px-6 py-3 bg-white text-blue-700 font-semibold rounded-lg hover:bg-gray-100 hover:scale-105 transition transform">
+        Notify Me
+      </button>
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 py-6 text-center text-gray-500 text-sm">
+    Comments or suggestions are always welcome: <a href=mailto:dustin@logwell.ca
+      class="text-blue-700">dustin@logwell.ca</a> <br>
+    © 2025 LogWell.ca — All rights reserved.
+  </footer>
+</body>
+
+</html>
